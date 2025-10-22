@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الموقع الرسمي | متجر الملوك</title>
+    <style>
+        @keyframes neonGlow {
+            0%, 100% { text-shadow: 0 0 5px #ffd700, 0 0 10px #ffd700, 0 0 20px #ffd700, 0 0 40px #ffd700; }
+            50% { text-shadow: 0 0 10px #ffd700, 0 0 20px #ffd700, 0 0 30px #ffd700, 0 0 50px #ffd700; }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        body {
+            margin: 0;
+            font-family: 'Tajawal', sans-serif;
+            background: #000;
+            background-image: radial-gradient(circle at 50% 50%, rgba(255,215,0,0.1) 0%, transparent 70%);
+            color: #fff;
+            text-align: center;
+            overflow-x: hidden;
+            box-shadow: 0 0 30px #ffd700 inset;
+            border: 3px solid #ffd700;
+        }
+        header {
+            padding: 25px;
+            font-size: 22px;
+            background: linear-gradient(135deg, #d4af37, #f1c40f);
+            color: #000;
+            font-weight: bold;
+            box-shadow: 0 0 25px #ffd700;
+            text-shadow: 0 0 12px #fff;
+            border-bottom: 3px solid #ffd700;
+            position: relative;
+            animation: fadeIn 1s ease forwards;
+        }
+        header::after {
+            content: '';
+            display: block;
+            margin: 10px auto 0;
+            width: 60%;
+            height: 4px;
+            background: linear-gradient(90deg, #ffd700, #f1c40f, #ffd700);
+            border-radius: 2px;
+            box-shadow: 0 0 15px #ffd700;
+        }
+        .gold-box {
+            margin: 50px auto;
+            width: 80%;
+            padding: 30px;
+            border-radius: 15px;
+            background: rgba(255, 215, 0, 0.85);
+            color: #000;
+            font-size: 20px;
+            border: 3px solid #fff;
+            box-shadow: 0 0 30px #ffd700;
+            text-shadow: 0 0 8px #fff;
+            animation: fadeIn 1.5s ease forwards;
+        }
+        .services, .features {
+            font-size: 18px;
+            margin: 20px 0 40px 0;
+            line-height: 2.2;
+            text-shadow: 0 0 8px #ffd700;
+            animation: fadeIn 2s ease forwards;
+        }
+        .features {
+            border:2px solid #ffd700 !important;
+            box-shadow:0 0 20px #ffd700 !important;
+            padding:25px;
+            border-radius:15px;
+        }
+        .btn-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            animation: fadeIn 2.5s ease forwards;
+        }
+        .btn {
+            padding: 15px 25px;
+            background: #d4af37;
+            color: #000;
+            font-size: 17px;
+            font-weight: bold;
+            border-radius: 10px;
+            text-decoration: none;
+            box-shadow: 0 0 20px #ffd700;
+            transition: 0.3s;
+            text-shadow:0 0 8px #fff;
+        }
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px #fff;
+        }
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 16px;
+            text-shadow:0 0 8px #fff;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            animation: fadeIn 3s ease forwards;
+        }
+        .feature-item {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            border: 2px solid #ffd700;
+            border-radius: 12px;
+            box-shadow: 0 0 15px #ffd700;
+            text-shadow: 0 0 8px #ffd700;
+            color: #ffd700;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeIn 2s ease forwards;
+        }
+        .feature-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #ffd700;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        الموقع الرسمي مَتّجِڒٍ مَلَوِګ | 𝗸𝗶𝗻𝗴𝘀 𝘀𝘁𝗼𝗿𝗲࿐
+    </header><div class="gold-box">
+    متجرنا "ملوك" يقدم أفضل العروض والخدمات بجودة عالية وبأسعار مناسبة للجميع 🔥
+</div>
+
+<div class="services">
+    بعض خدمات متوفرة متجرنا<br>
+    حسابات العاب 🎮<br>
+    هدايا 🎁<br>
+    ثغرات ممنوعة ⚠️<br>
+    ادوات بايثون 🐍<br>
+    حسابات مواقع تواصل الاجتماعي 📲<br>
+    قنوات تليجرام ⚜️<br>
+    وغيرها من العروض في البوت اسفله
+</div>
+
+<div class="features">
+    <div class="feature-item">✅ سرعة التسليم</div>
+    <div class="feature-item">🛡️ ضمان كامل</div>
+    <div class="feature-item">🎯 دعم فني 24/7</div>
+    <div class="feature-item">💳 تعامل آمن وموثوق</div>
+    <div class="feature-item">🎁 هدايا دخول الموقع</div>
+    <div class="feature-item">🔄 تحديثات مستمرة</div>
+    <div class="feature-item">📊 إحصائيات العملاء</div>
+</div>
+
+<div class="btn-container">
+    <a class="btn" href="https://t.me/King_Storexbot" target="_blank">دخول البوت</a>
+    <a class="btn" href="https://t.me/+CZx_5VULlBQ3ODk0" target="_blank">قناة البوت</a>
+    <a class="btn" href="https://t.me/c/2261792253/4189" target="_blank">شراء نقاط</a>
+    <a class="btn" href="https://t.me/King_Storexbot?start=tof3af680836d28bdc771ac690077143f7790309" target="_blank">هدية دخول الموقع 🎁</a>
+</div>
+
+<footer>
+    مطور البوت : <a class="btn" style="padding: 8px 15px; font-size: 15px;" href="https://t.me/R_H_A_k" target="_blank">@R_H_A_k</a>
+</footer>
+
+</body>
+</html>
